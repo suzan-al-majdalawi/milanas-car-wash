@@ -90,7 +90,7 @@ nav a:hover {
       rgba(16, 36, 59, 0.94),
       rgba(16, 36, 59, 0.55)
     ),
-    url("images/car-wash.jpg") center/cover no-repeat,
+    url("car-wash.jpg") center/cover no-repeat,
     var(--navy);
   color: var(--white);
 }
