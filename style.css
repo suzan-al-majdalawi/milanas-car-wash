@@ -1,0 +1,534 @@
+
+/*
+  MILOS BILTVÄTT
+  Modern design – Marinblå, vit och gul
+*/
+
+:root {
+  --navy: #10243b;
+  --blue: #244b70;
+  --yellow: #f2b705;
+  --white: #ffffff;
+  --background: #f4f6f8;
+  --text: #263445;
+  --muted: #858b98;
+  --border: #dce2e8;
+  --shadow: 0 8px 25px rgba(16, 36, 59, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* HEADER */
+
+.header {
+  background: var(--navy);
+  color: var(--white);
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.logo {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: var(--yellow);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--yellow);
+}
+
+/* HERO */
+
+.hero {
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(16, 36, 59, 0.94),
+      rgba(16, 36, 59, 0.55)
+    ),
+    url("images/car-wash.jpg") center/cover no-repeat,
+    var(--navy);
+  color: var(--white);
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.subtitle {
+  color: var(--yellow);
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.15;
+  margin: 15px 0;
+}
+
+h2 {
+  color: var(--navy);
+  font-size: 30px;
+}
+
+h3 {
+  color: var(--navy);
+}
+
+/* BUTTONS */
+
+.btn,
+.small-btn {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--navy);
+  padding: 13px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  margin: 8px 8px 8px 0;
+  transition: all 0.3s ease;
+}
+
+.btn:hover,
+.small-btn:hover {
+  background: var(--navy);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--white);
+  color: var(--white);
+}
+
+/* GENERAL SECTIONS */
+
+.intro,
+.services-preview,
+.locations,
+.price-section {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.intro {
+  max-width: 900px;
+  margin: auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(230px, 1fr)
+  );
+  gap: 22px;
+  margin: 30px 0;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: var(--shadow);
+}
+
+.card strong {
+  display: block;
+  color: var(--blue);
+  font-size: 22px;
+  margin: 18px 0;
+}
+
+.featured,
+.highlighted {
+  border: 2px solid var(--yellow);
+}
+
+.popular {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--navy);
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.text-link {
+  color: var(--blue);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* PAGE HEADING */
+
+.page-heading {
+  background: var(--navy);
+  color: var(--white);
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.page-heading h1 {
+  font-size: 42px;
+  color: var(--white);
+}
+
+.page-heading p:last-child {
+  color: #e0e6ed;
+}
+
+/* PRICE GRID */
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+  gap: 28px;
+  text-align: left;
+  align-items: stretch;
+}
+
+/* SERVICE CARDS */
+
+.service-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(16, 36, 59, 0.15);
+}
+
+/* SERVICE IMAGES */
+
+.service-image {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  background: #dce2e8;
+}
+
+.service-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover .service-image img {
+  transform: scale(1.05);
+}
+
+/* PRICE LABEL ON IMAGE */
+
+.image-price {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  background: var(--white);
+  color: var(--muted);
+  border-radius: 40px;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.image-price strong {
+  display: inline;
+  color: var(--navy);
+  font-size: 23px;
+  letter-spacing: 0;
+  margin-left: 5px;
+}
+
+/* POPULAR LABEL */
+
+.service-image .popular {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: var(--yellow);
+  color: var(--navy);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+/* SERVICE CONTENT */
+
+.service-content {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.service-content h2 {
+  color: var(--navy);
+  font-size: 25px;
+  margin: 8px 0 12px;
+}
+
+.service-content p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+.service-content .small-btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+/* HIGHLIGHTED SERVICE */
+
+.service-card.highlighted {
+  border: 2px solid var(--yellow);
+}
+
+/* PRICE NOTE */
+
+.price-note {
+  margin-top: 40px;
+  color: #596777;
+  font-size: 14px;
+}
+
+/* CONTACT SECTION */
+
+.contact-banner {
+  background: var(--navy);
+  color: var(--white);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.contact-banner h2 {
+  color: var(--white);
+}
+
+.contact-banner p {
+  color: #e0e6ed;
+}
+
+/* BOOKING */
+
+.booking-section {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.booking-form {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.booking-form label {
+  display: block;
+  margin-top: 16px;
+  font-weight: bold;
+  color: var(--navy);
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 13px;
+  margin-top: 7px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+  outline: 2px solid var(--yellow);
+  border-color: var(--yellow);
+}
+
+.booking-form button {
+  margin-top: 22px;
+}
+
+.booking-info {
+  background: var(--white);
+  padding: 25px;
+  border-radius: 16px;
+  margin-top: 25px;
+  box-shadow: var(--shadow);
+}
+
+/* FOOTER */
+
+footer {
+  background: #0b1929;
+  color: var(--white);
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .header {
+    padding: 20px 5%;
+  }
+
+  .price-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav ul {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .hero {
+    padding: 50px 6%;
+    min-height: 380px;
+  }
+
+  .page-heading {
+    padding: 45px 6%;
+  }
+
+  .page-heading h1 {
+    font-size: 34px;
+  }
+
+  .intro,
+  .services-preview,
+  .locations,
+  .price-section {
+    padding: 35px 6%;
+  }
+
+  .price-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .service-image {
+    height: 260px;
+  }
+
+  .service-content {
+    padding: 24px;
+  }
+
+  .service-content h2 {
+    font-size: 23px;
+  }
+
+  .booking-form {
+    padding: 22px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .logo {
+    font-size: 20px;
+  }
+
+  .service-image {
+    height: 220px;
+  }
+
+  .image-price {
+    right: 12px;
+    bottom: 12px;
+    padding: 8px 14px;
+  }
+}
